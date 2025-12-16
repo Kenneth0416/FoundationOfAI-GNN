@@ -1,0 +1,6 @@
+Command: bash experiments/setup_env.sh
+Outcome: failed during pip install due to ProxyError (403 Forbidden) when reaching pip/torch indices.
+Excerpt:
+WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ProxyError('Cannot connect to proxy.', OSError('Tunnel connection failed: 403 Forbidden'))': /simple/torch/
+ERROR: Could not find a version that satisfies the requirement torch (from versions: none)
+ERROR: No matching distribution found for torch

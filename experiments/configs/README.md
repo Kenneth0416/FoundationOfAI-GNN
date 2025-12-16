@@ -1,0 +1,1 @@
+This directory is reserved for any custom configuration files (e.g., modified trackeval settings). The evaluation script autogenerates `trackeval_config.json` under `experiments/evaluation/` for convenience.
