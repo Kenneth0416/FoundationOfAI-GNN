@@ -1,0 +1,7 @@
+Lightweight experimental validation under identical detection conditions.
+
+Dataset: MOT17 (sequences MOT17-02 and MOT17-04 with official detections)
+Trackers: DeepSORT (Kalman + Hungarian), GNN-based mot_neural_solver
+Metrics: IDS and HOTA computed via trackeval
+
+Status: Execution blocked in this environment. The setup script failed to install dependencies due to a proxy/TLS restriction (403 from pip), so dataset download, tracking, and evaluation could not proceed. Re-run the pipeline in a network-permitted environment to populate metrics.csv with real values.
